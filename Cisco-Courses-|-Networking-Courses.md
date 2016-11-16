@@ -1,0 +1,4 @@
+Welcome to the Networking-Courses wiki!
+It is surprising to see the technological advancements around us. Each day something innovative makes our life simpler. We are now connected to everyone, even those who live seven seas afar. [Cisco Courses](www.iiht.com/cisco-learning-training-ccna-course-syllabus/), [Networking Courses](www.iiht.com/cisco-learning-training-ccna-course-syllabus/)
+All the things that seemed miraculous earlier have now become a part of our reality due to science and technological advancements. So look up to the IT industry as a bundle of opportunities where innumerable career options are awaiting. In order to know more about it and explore the IT field in depth we bring you IIHT. Want to know about Cisco and CCNA Courses fee? Reach us 1800-123-321-5.
+[CCNA Course Syllabus](www.iiht.com/cisco-learning-training-ccna-course-syllabus), [Cisco Courses Fees](www.iiht.com/cisco-learning-training-ccna-course-syllabus)
